@@ -1,5 +1,5 @@
 # 🌸 Hey there, I'm Divyani Tiwari! 👋
-### B.Sc Computer Science Student | Aspiring Data Analyst | Specialized in Power BI
+### B.Sc Computer Science Student | Aspiring Data Analyst | Bulid interactive dashboards in Power BI
 
 
 ### 📌 About Me
