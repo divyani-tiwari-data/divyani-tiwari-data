@@ -21,7 +21,7 @@
 ---
 
 ### 🚀 Featured Projects
-* 🛒 **[E-commerce Sales Dashboard]:** Built an interactive Power BI dashboard analyzing sales trends, customer behavior, and key revenue metrics using DAX and custom visualization.
+* 🛒 **[E-commerce Sales Dashboard](https://github.com/divyani-tiwari-data/E-Commerce-Sales-Dashboard-):** Built an interactive Power BI dashboard analyzing sales trends, customer behavior, and key revenue metrics using DAX and custom visualization.
 * 👥 **[HR Analytics Dashboard]:** Designed an end-to-end HR dashboard to monitor employee attrition, performance metrics, and department demographics through effective data modeling.
 
 ---
