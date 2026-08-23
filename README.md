@@ -1,4 +1,4 @@
-🌸 Hey there, I'm Divyani Tiwari! 👋
+**🌸 Hey there, I'm Divyani Tiwari! 👋**
 
 **B.Sc Computer Science Student | Aspiring Data Analyst | Building interactive dashboards in Power BI**
 
